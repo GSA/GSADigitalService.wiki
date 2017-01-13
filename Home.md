@@ -8,7 +8,7 @@ Laptop Setup
 Planning
 Design
 Development
-* DevOps
+* [DevOps](https://github.com/GSA/GSADigitalService/wiki/DevOps)
 * Style Guides
 * Version Control
 Production
