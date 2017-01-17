@@ -16,7 +16,7 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 
 
 ####Cost
-- CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering two gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application) - $20,000/yr
+- CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application) - $20,000/yr
 
 ####Container Setup
 - Setup a “standard” environment with GitHub, CI, Auto Testing (later adding in CD and metrics)
