@@ -26,7 +26,7 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 - Naming convention of sandbox should include project and/or developer name for identification of who or why the contain was established
 
 ####Configuration Management (CM)
-- Example with GitHub, CI, CD: [simple NodeJS app](https://github.com/jfredrickson5/DevOps-test-node)
+- Example with GitHub w/ CI: [simple NodeJS app](https://github.com/jfredrickson5/DevOps-test-node)
 - Common setup is to have one branch per environment (dev, test, prod)
    - Devs commit to dev branch
    - When code is ready for UAT, merge it from the dev branch into test branch
@@ -37,7 +37,7 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 - CD tool deploys to environments based on which branch was updated (e.g., commit/push to test branch results in auto deploy to test environment)
 
 ####Testing
-- Template testing file/instructions so at a minimum check for consistency in code?
+- Template testing file/instructions so at a minimum check for consistency in code
 
 ####Database integration
 - MySQL and PostGres - open source databases, these are native to Cloud.gov
