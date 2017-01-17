@@ -1,30 +1,34 @@
 #GSA Digital Service (GSADS) DevOps
 
-##Server Setup for GSADS
-- CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering two gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application)
-- User should login with gsa.gov account invoking the 2FA
-- Naming convention of sandbox should include project and/or developer name to all for identification of who setup the container
+##Approach
+This outlines GSADS's approach to implementing DevOps.  Our plan is to use one of two platform options (cloud.gov or BSP) providing a modern cloud hosting solution with development tools.  In almost all cases, GSADS will perform the work to replatform current solutions or use these solutions as a starting point for application modernization and development.  
+
+Teams in/outside of GSA can utilize our services to modernize or can take the information provided in this wiki and create their own environments.
 
 ***
 
 ##App Management
-- Clone a basic [NodeJS app](https://github.com/jfredrickson5/DevOps-test-node)
 
 ###Cloud.gov
 ####Use
 
 ####Cost
 
-####Setup
-- Setup a “standard” environment with GitHub, CI, Auto Testing (later adding in CD and metrics)
-- Example with GitHub, CI, CD: [simple NodeJS app](https://github.com/jfredrickson5/DevOps-test-node)
-- Github repo with dev, test, prod code
+- CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering two gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application) - $20,000/yr
 
-#####Continuous Integration (CI)
+####Container Setup
+- Setup a “standard” environment with GitHub, CI, Auto Testing (later adding in CD and metrics)
+- User should login with gsa.gov account invoking the 2FA
+- Naming convention of sandbox should include project and/or developer name to all for identification of who setup the container
+
+####Configuration Management (CM)
+- Example with GitHub, CI, CD: [simple NodeJS app](https://github.com/jfredrickson5/DevOps-test-node)
 - Common setup is to have one branch per environment (dev, test, prod)
    - Devs commit to dev branch
    - When code is ready for UAT, merge it from the dev branch into test branch
    - When ready for prod, merge from test into prod branch
+
+#####Continuous Integration (CI)
 - Configure CI/CD tool (e.g., Travis) to detect Git pushes
 - CD tool deploys to environments based on which branch was updated (e.g., commit/push to test branch results in auto deploy to test environment)
 
