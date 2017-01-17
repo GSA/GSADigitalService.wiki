@@ -23,7 +23,7 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 ####Container Setup
 - Setup a “standard” environment with GitHub, CI, Auto Testing (later adding in CD and metrics)
 - User should login with gsa.gov account invoking the 2FA
-- Naming convention of sandbox should include project and/or developer name to all for identification of who setup the container
+- Naming convention of sandbox should include project and/or developer name for identification of who or why the contain was established
 
 ####Configuration Management (CM)
 - Example with GitHub, CI, CD: [simple NodeJS app](https://github.com/jfredrickson5/DevOps-test-node)
