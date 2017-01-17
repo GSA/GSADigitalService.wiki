@@ -10,10 +10,12 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 ##App Management
 
 ###Cloud.gov
+
 ####Use
 
-####Cost
 
+
+####Cost
 - CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering two gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application) - $20,000/yr
 
 ####Container Setup
@@ -28,15 +30,16 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
    - When code is ready for UAT, merge it from the dev branch into test branch
    - When ready for prod, merge from test into prod branch
 
-#####Continuous Integration (CI)
+####Continuous Integration (CI)
 - Configure CI/CD tool (e.g., Travis) to detect Git pushes
 - CD tool deploys to environments based on which branch was updated (e.g., commit/push to test branch results in auto deploy to test environment)
 
-#####Testing
+####Testing
 - Template testing file/instructions so at a minimum check for consistency in code?
 
-#####Database integration
-- Types, connections, etc.
+####Database integration
+- MySQL and PostGres - open source databases, these are native to Cloud.gov
+- How to connect to these DBs - example(s)
 
 ###Business Service Platform (BSP)
 - Coming soon!
