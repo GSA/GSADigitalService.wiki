@@ -7,13 +7,11 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 
 ***
 
-##App Management
+##DevOps Setup
 
 ###Cloud.gov
 
 ####Use
-
-
 
 ####Cost
 - CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application) - $20,000/yr
