@@ -11,7 +11,8 @@ Resources:
 
 
 ##Basic Server
-
-##Containerization
+- CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering two gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application)
+- User should login with gsa.gov account invoking the 2FA
+- Naming convention of sandbox should include project and/or developer name to all for identification of who setup the container
 
 ##
