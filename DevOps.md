@@ -12,6 +12,10 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 ###Cloud.gov
 
 ####Use
+- PaaS on top of Amazon Web Services exposing specified technologies (not all AWS stack or all legacy government tools)
+- Used for hosting applications in the cloud that adhere to open standards and DevOps - cloud solution, open source software with configuration management, CI/CD, auto testing, open databases
+- Best for static sites and simple web/mobile applications
+- Simple static sites (no database) can also use [Federalist](https://federalist.18f.gov/) - an 18F platform on top of cloud.gov that is cheap and easy to implement (think WordPress for government)
 
 ####Cost
 - CTO paid version of [cloud.gov](https://dashboard.fr.cloud.gov) offering gsa-cto environment with unlimited sandboxes (and supposedly one full-scale production application) - $20,000/yr
