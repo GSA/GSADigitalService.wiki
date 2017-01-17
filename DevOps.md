@@ -3,7 +3,7 @@
 ##Approach
 This outlines GSADS's approach to implementing DevOps.  Our plan is to use one of two platform options (cloud.gov or BSP) providing a modern cloud hosting solution with development tools.  In almost all cases, GSADS will perform the work to replatform current solutions or use these solutions as a starting point for application modernization and development.  
 
-Teams in/outside of GSA can utilize our services to modernize or can take the information provided in this wiki and create their own environments.
+Teams in/outside of GSA can take the information provided in this wiki and create their own environments.
 
 ***
 
