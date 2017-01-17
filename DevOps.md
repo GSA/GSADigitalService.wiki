@@ -43,6 +43,10 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 - MySQL and PostGres - open source databases, these are native to Cloud.gov
 - How to connect to these DBs - example(s)
 
+####Stay Connected
+- [Subscribe](https://cloud.gov/#updates) to updates from the cloud.gov team
+- [Request to join](https://chat.18f.gov/) the #devops-public channel on TTS slack
+
 ###Business Service Platform (BSP)
 - Coming soon!
 
