@@ -41,20 +41,20 @@ Teams in/outside of GSA can take the information provided in this wiki and creat
 
 Can be done at different stages - pre-commit, pre-push
 
-PhantomJS - for javascript and interface testing.
-Screener - for visual regression testing
-Brakeman - for security testing of Ruby on Rails apps
-HTML Proofer - for testing rendered HTML
-Hound - for testing style guide violations
-JSHint - JavaScript linter
-Rubocop - Ruby static code analyzer
-Stylelint - style linter
-ESLInt - JavaScript linter
-PageSpeed
-CasperJS
-Phantomas
-Wraith
-Ghost Inspector
+PhantomJS - for javascript and interface testing  
+Screener - for visual regression testing  
+Brakeman - for security testing of Ruby on Rails apps  
+HTML Proofer - for testing rendered HTML  
+Hound - for testing style guide violations  
+JSHint - JavaScript linter  
+Rubocop - Ruby static code analyzer  
+Stylelint - style linter  
+ESLInt - JavaScript linter  
+PageSpeed  
+CasperJS  
+Phantom JS  
+Wraith  
+Ghost Inspector  
 
 ####Database integration
 - MySQL and PostGres - open source databases, these are native to Cloud.gov
