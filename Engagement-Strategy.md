@@ -1,4 +1,5 @@
 GSADS Engagement Strategy
+
 1.) Platform
 - AWS - do we have access to a GSA AWS environment for prod apps?
 - Cloud.gov
