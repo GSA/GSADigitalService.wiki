@@ -10,8 +10,7 @@ This is the playbook for the GSA Digital Service team. It details how we make we
 4. Development  
  * [DevOps](https://github.com/GSA/GSADigitalService/wiki/DevOps)
  * [DevOps Toolchain](https://github.com/GSA/GSADigitalService/wiki/Toolchain-for-DevOps)
-5. Success
+5. Sites and projects
  * [tech.gsa.gov](https://tech.gsa.gov/)
  * open.gsa.gov - TBD
- * Sustainability Operations & Maintenance Tool (SOM) - TBD
- * [Others](https://tech.gsa.gov/projects/)
+ * [Projects](https://tech.gsa.gov/projects/)
