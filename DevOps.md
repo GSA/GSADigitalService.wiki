@@ -64,8 +64,6 @@ Ghost Inspector
 - [Subscribe](https://cloud.gov/#updates) to updates from the cloud.gov team
 - [Request to join](https://chat.18f.gov/) the #devops-public channel on TTS slack
 
-###Business Service Platform (BSP)
-- Coming soon!
 
 ***
 
