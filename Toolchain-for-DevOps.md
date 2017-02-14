@@ -1,4 +1,4 @@
-One of many configurations with various sets of tools at used by the development team.  Preference is to go open source and use the tools approved through our governance and security processes.
+One of many configurations with various sets of tools used by the development team.  Preference is to go open source and use the tools approved through our governance and security processes.
 
 |Tool type|cloud.gov|AWS|
 |---|---|---|
