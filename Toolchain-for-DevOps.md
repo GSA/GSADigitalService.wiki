@@ -9,4 +9,4 @@ One of many configurations with various sets of tools used by the development te
 |Infrastructure as code|CF manifest files|AWS CloudFormation, Ansible, Chef, Puppet, Terraform|
 |Collaboration|Google drive, Slack, Trello, GitHub issues/projects|Google drive, Slack, Trello, GitHub issues/projects|
 |Security compliance|OpenControl Compliance Masonry|OpenControl Compliance Masonry|
-|Other|[12 factor methodology](http://12factor.net)|[12 factor methodology](http://12factor.net)|
+|Other|[twelve-factor app methodology](http://12factor.net)|[twelve-factor app methodology](http://12factor.net)|
