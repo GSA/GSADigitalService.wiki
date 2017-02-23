@@ -10,6 +10,7 @@ This is the playbook for the GSA Digital Service team. It details how we make we
 4. Development  
  * [DevOps](https://github.com/GSA/GSADigitalService/wiki/DevOps)
  * [DevOps Toolchain](https://github.com/GSA/GSADigitalService/wiki/Toolchain-for-DevOps)
+ * [Release Checklist](https://github.com/GSA/GSADigitalService/wiki/Release-Checklist)
 5. Our work
  * [tech.gsa.gov](https://tech.gsa.gov/)
  * open.gsa.gov - TBD
