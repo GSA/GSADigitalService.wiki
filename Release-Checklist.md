@@ -1,0 +1,1 @@
+First off, do all the things on [this list](https://pages.18f.gov/before-you-ship/)
