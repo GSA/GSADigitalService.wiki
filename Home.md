@@ -5,7 +5,9 @@ This is the playbook for the GSA Digital Service team. It details how we make we
  * [Joe Castle](https://tech.gsa.gov/team/joseph-castle/)
  * [Sara Cope](https://tech.gsa.gov/team/sara-cope/)
  * [Jeff Fredrickson](https://tech.gsa.gov/team/jeff-fredrickson/)
-2. Capabilities - TBD 
+2. Capabilities
+ * Project augmentation and consulting support
+ * "Hands-On" development - manage the entire project start to finish
 3. [Engagement Strategy](https://github.com/GSA/GSADigitalService/wiki/Engagement-Strategy)
 4. Development  
  * [DevOps](https://github.com/GSA/GSADigitalService/wiki/DevOps)
