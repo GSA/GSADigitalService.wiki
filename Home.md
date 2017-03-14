@@ -1,6 +1,6 @@
 This is the playbook for the GSA Digital Service team. It details how we make web products and applications and how we run our projects. It is a living document that we continuously update and improve. 
 
-##Table of Contents:  
+Table of Contents:  
 1. Our Team
  * [Joe Castle](https://tech.gsa.gov/team/joseph-castle/)
  * [Sara Cope](https://tech.gsa.gov/team/sara-cope/)
