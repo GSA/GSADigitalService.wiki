@@ -15,5 +15,5 @@ Table of Contents:
  * [Release Checklist](https://github.com/GSA/GSADigitalService/wiki/Release-Checklist)
 5. Our work
  * [tech.gsa.gov](https://tech.gsa.gov/)
- * open.gsa.gov - TBD
+ * [open.gsa.gov](https://open.gsa.gov/)
  * [Projects](https://tech.gsa.gov/projects/)
