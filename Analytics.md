@@ -5,14 +5,16 @@ We track site analytics by using the Federal Digital Analytics Program (DAP) goo
 
 Below is common set of parameters to get started with when using the Digital Analytics Program (DAP) script in your site.
 
-agency=GSA //set agency
-subagency=CTO //set sub-agency
-sitetopic=IT //set site topic
+```
+agency=GSA              //set agency
+subagency=CTO           //set sub-agency
+sitetopic=IT            //set site topic
 siteplatform=Federalist //platform
-sp=term //site search tracking
-exts=pdf // extensions to track downloads for
-dclink=true //enable demographic data
-enhlink=true //sets Enhanced Link Attribution, so that Google Analytics understands that in-page links are separate
+sp=term                 //site search tracking
+exts=pdf                //extensions to track downloads for
+dclink=true             //enable demographic data
+enhlink=true            //sets Enhanced Link Attribution, so that Google Analytics understands that in-page links are separate
+```
 
 Resources:
 
