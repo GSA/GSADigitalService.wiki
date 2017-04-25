@@ -13,6 +13,7 @@ Table of Contents:
  * [DevOps](https://github.com/GSA/GSADigitalService/wiki/DevOps)
  * [DevOps Toolchain](https://github.com/GSA/GSADigitalService/wiki/Toolchain-for-DevOps)
  * [Release Checklist](https://github.com/GSA/GSADigitalService/wiki/Release-Checklist)
+ * [Common DAP Script]
 5. Our work
  * [tech.gsa.gov](https://tech.gsa.gov/)
  * [open.gsa.gov](https://open.gsa.gov/)
